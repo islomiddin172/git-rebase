@@ -1,6 +1,10 @@
 from config import describe
 
 
+def welcome():
+    return "Добро пожаловать!"
+
+
 def main():
     print(describe())
 
